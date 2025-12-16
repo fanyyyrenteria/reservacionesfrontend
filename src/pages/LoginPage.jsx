@@ -8,7 +8,7 @@ import {
   IoEyeSharp,
   IoEyeOffSharp,
 } from "react-icons/io5";
-// import ReCaptcha from "react-google-recaptcha";
+import ReCaptcha from "react-google-recaptcha";
 
 function LoginPage() {
   const {
@@ -22,7 +22,7 @@ function LoginPage() {
   const { signIn, isAuthenticated, errors: loginErrors, isAdmin } = useAuth();
   const navigate = useNavigate();
   const [passwordShown, setPasswordShown] = useState(false);
-  // const [captchaValue, setCaptchaValue] = useState(null);
+  const [captchaValue, setCaptchaValue] = useState(null);
 
   const togglePasswordVisibility = () => {
     setPasswordShown(!passwordShown);
@@ -109,17 +109,17 @@ function LoginPage() {
               )}
             </div>
 
-            {/* Comentado temporalmente para producción */}
-            {/* <div className="flex justify-center mt-4">
+            <div className="flex justify-center mt-4">
               <ReCaptcha
-                sitekey="6Ld8QyosAAAAALHDetOfifmeRp1Jm4DkAvaPxOEK"
+                sitekey="6Lce_iwsAAAAAGBgSE4A3M7RleC58UelJGg-KStq"
                 onChange={(value) => setCaptchaValue(value)}
               />
-            </div> */}
+            </div>
 
             <button
               type="submit"
-              className="w-full bg-slate-900 hover:bg-slate-800 text-white font-bold py-3 px-4 rounded-full transition mt-6"
+              disabled={!captchaValue}
+              className="w-full bg-slate-900 hover:bg-slate-800 text-white font-bold py-3 px-4 rounded-full transition disabled:bg-slate-400 disabled:cursor-not-allowed mt-6"
             >
               Entrar
             </button>
