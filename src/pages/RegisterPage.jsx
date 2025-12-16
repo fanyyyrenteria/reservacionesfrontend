@@ -44,9 +44,9 @@ function RegisterPage() {
   }); // Fin de handleSubmit
 
   return (
-    <div className="flex items-center justify-center h-screen bg-linear-to-b from-blue-400 to-blue-300">
-      <div className="bg-blue-200 max-w-md w-full p-10 rounded-lg shadow-xl">
-        <h1 className="text-3xl font-bold mb-5 text-gray-800 text-center">Registro</h1>
+    <div className="flex items-center justify-center min-h-screen bg-linear-to-b from-blue-400 to-blue-300 py-6 px-4">
+      <div className="bg-blue-200 max-w-md w-full p-6 sm:p-10 rounded-lg shadow-xl">
+        <h1 className="text-2xl sm:text-3xl font-bold mb-4 sm:mb-5 text-gray-800 text-center">Registro</h1>
         {registerErrors.map((error, i) => (
           <div className="bg-red-500 p-2 my-2 text-white rounded" key={i}>
             {error}

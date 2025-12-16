@@ -5,14 +5,14 @@ function HomePage() {
     const { isAuthenticated, user } = useAuth();
 
     return (
-        <div className="min-h-screen bg-linear-to-b from-blue-400 to-blue-300 flex items-center justify-center py-12">
+        <div className="min-h-screen bg-linear-to-b from-blue-400 to-blue-300 flex items-center justify-center py-6 px-4 sm:py-12">
             <div className="max-w-2xl w-full mx-auto">
         
-                <div className="bg-blue-200 rounded-t-lg p-6 shadow-md">
-                    <h1 className="text-4xl font-bold text-center text-gray-800 mb-2">
+                <div className="bg-blue-200 rounded-t-lg p-4 sm:p-6 shadow-md">
+                    <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold text-center text-gray-800 mb-2">
                         Restaurante &quot;El Titanic&quot;
                     </h1>
-                    <div className="flex justify-end gap-4">
+                    <div className="flex justify-end gap-2 sm:gap-4 flex-wrap">
                         {!isAuthenticated ? (
                             <>
                                 <Link 
@@ -40,12 +40,12 @@ function HomePage() {
                 </div>
 
                 {/* Main Content */}
-                <div className="bg-blue-300 p-12 rounded-b-lg shadow-xl">
-                    <div className="text-center mb-12">
-                        <h2 className="text-5xl font-bold text-white mb-4 tracking-wide">
+                <div className="bg-blue-300 p-6 sm:p-8 md:p-12 rounded-b-lg shadow-xl">
+                    <div className="text-center mb-8 sm:mb-12">
+                        <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-4 tracking-wide">
                             COMIDA PARA TODOS
                         </h2>
-                        <p className="text-xl text-white mb-8">
+                        <p className="text-lg sm:text-xl text-white mb-6 sm:mb-8">
                             ¡Reservar nunca fue tan exquisito!
                         </p>
                         

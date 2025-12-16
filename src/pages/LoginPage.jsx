@@ -40,17 +40,17 @@ function LoginPage() {
   });
 
   return (
-    <div className="min-h-screen bg-linear-to-b from-blue-400 to-blue-300 flex items-center justify-center py-12">
-      <div className="max-w-md w-full mx-auto px-4">
+    <div className="min-h-screen bg-linear-to-b from-blue-400 to-blue-300 flex items-center justify-center py-6 px-4 sm:py-12">
+      <div className="max-w-md w-full mx-auto">
     
-        <div className="text-center mb-8">
-          <h1 className="text-4xl font-bold text-white mb-2">Restaurante El Titanic</h1>
-          <p className="text-blue-100">Reservaciones</p>
+        <div className="text-center mb-6 sm:mb-8">
+          <h1 className="text-3xl sm:text-4xl font-bold text-white mb-2">Restaurante El Titanic</h1>
+          <p className="text-sm sm:text-base text-blue-100">Reservaciones</p>
         </div>
 
         {/* Formulario de Login */}
-        <div className="bg-blue-200 w-full p-8 rounded-lg shadow-xl">
-          <h2 className="text-2xl font-bold text-center mb-6 text-slate-900">
+        <div className="bg-blue-200 w-full p-6 sm:p-8 rounded-lg shadow-xl">
+          <h2 className="text-xl sm:text-2xl font-bold text-center mb-4 sm:mb-6 text-slate-900">
             Iniciar sesión
           </h2>
 
