@@ -45,7 +45,7 @@ function CustomersPage() {
   };
 
   return (
-    <div className="min-h-screen bg-linear-to-br from-blue-500 via-blue-400 to-indigo-400 p-8">
+    <div className="min-h-screen bg-linear-to-br from-blue-500 via-blue-400 to-indigo-400 p-3 sm:p-6 md:p-8">
       <div className="max-w-7xl mx-auto">
         {/* Header Mejorado */}
         <div className="bg-linear-to-r from-blue-600 to-indigo-600 rounded-t-2xl p-6 shadow-2xl">

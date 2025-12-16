@@ -13,12 +13,12 @@ function UserMainPage() {
   };
 
   return (
-    <div className="min-h-screen bg-linear-to-b from-blue-400 to-blue-300 py-8">
+    <div className="min-h-screen bg-linear-to-b from-blue-400 to-blue-300 py-4 px-4 sm:py-8">
       <div className="max-w-4xl mx-auto">
         {/* Header */}
-        <div className="bg-blue-200 rounded-t-lg p-4 shadow-md">
-          <div className="flex justify-between items-center">
-            <h1 className="text-3xl font-bold text-gray-800">
+        <div className="bg-blue-200 rounded-t-lg p-4 sm:p-6 shadow-md">
+          <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2">
+            <h1 className="text-xl sm:text-2xl md:text-3xl font-bold text-gray-800">
               Restaurante &quot;El Titanic&quot;
             </h1>
             <div className="text-right">
@@ -34,14 +34,14 @@ function UserMainPage() {
         </div>
 
         {/* Main Content */}
-        <div className="bg-blue-300 p-12">
-          <div className="flex justify-center gap-8 mb-16">
+        <div className="bg-blue-300 p-6 sm:p-8 md:p-12">
+          <div className="flex flex-col sm:flex-row justify-center gap-4 sm:gap-6 md:gap-8 mb-8 sm:mb-12 md:mb-16">
             {/* Botón Estatus */}
             <Link
               to="/reservaciones/estatus"
-              className="bg-gray-800 hover:bg-gray-700 text-white font-bold py-12 px-16 rounded-3xl shadow-lg transition-all duration-300 transform hover:scale-105 text-center"
+              className="bg-gray-800 hover:bg-gray-700 text-white font-bold py-8 sm:py-10 md:py-12 px-10 sm:px-12 md:px-16 rounded-2xl sm:rounded-3xl shadow-lg transition-all duration-300 transform hover:scale-105 text-center"
             >
-              <span className="text-2xl">Estatus</span>
+              <span className="text-xl sm:text-xl md:text-2xl">Estatus</span>
             </Link>
 
             {/* Botón Sobre Nosotros */}

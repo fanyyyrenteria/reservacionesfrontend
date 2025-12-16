@@ -92,11 +92,11 @@ function ReservationsManagementPage() {
   };
 
   return (
-    <div className="min-h-screen bg-linear-to-br from-blue-500 via-blue-400 to-indigo-400 p-8">
+    <div className="min-h-screen bg-linear-to-br from-blue-500 via-blue-400 to-indigo-400 p-3 sm:p-6 md:p-8">
       <div className="max-w-7xl mx-auto">
         {/* Header con diseño mejorado */}
-        <div className="bg-linear-to-r from-blue-600 to-indigo-600 rounded-t-2xl p-6 shadow-2xl">
-          <div className="flex items-center justify-between">
+        <div className="bg-linear-to-r from-blue-600 to-indigo-600 rounded-t-2xl p-4 sm:p-6 shadow-2xl">
+          <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
             <button
               onClick={() => navigate(-1)}
               className="flex items-center gap-2 bg-white/20 hover:bg-white/30 text-white px-4 py-2 rounded-xl font-semibold transition-all duration-300 transform hover:scale-105 backdrop-blur-sm"

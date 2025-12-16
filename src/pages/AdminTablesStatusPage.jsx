@@ -160,7 +160,7 @@ function AdminTablesStatusPage() {
   };
 
   return (
-    <div className="min-h-screen bg-linear-to-b from-purple-500 via-purple-400 to-blue-400 p-8">
+    <div className="min-h-screen bg-linear-to-br from-purple-500 via-purple-400 to-indigo-400 p-3 sm:p-6 md:p-8">
       <div className="max-w-7xl mx-auto">
         {/* Header Mejorado */}
         <div className="bg-linear-to-r from-purple-100 via-white to-blue-100 rounded-2xl p-6 shadow-2xl mb-6 border-2 border-purple-200">

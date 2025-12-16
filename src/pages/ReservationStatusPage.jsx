@@ -72,30 +72,30 @@ function ReservationStatusPage() {
   };
 
   return (
-    <div className="min-h-screen bg-linear-to-b from-blue-400 to-blue-300 p-8">
+    <div className="min-h-screen bg-linear-to-b from-blue-400 to-blue-300 p-3 sm:p-6 md:p-8">
       <div className="max-w-5xl mx-auto">
         {/* Header */}
-        <div className="bg-blue-200 rounded-t-lg p-4 shadow-md flex items-center justify-between">
+        <div className="bg-blue-200 rounded-t-lg p-3 sm:p-4 shadow-md flex items-center justify-between gap-2">
           <button
             onClick={() => navigate('/user-main')}
-            className="bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded-lg shadow transition flex items-center gap-2"
+            className="bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-3 sm:px-4 rounded-lg shadow transition flex items-center gap-1 sm:gap-2 text-sm sm:text-base"
           >
-            <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <svg className="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 19l-7-7m0 0l7-7m-7 7h18" />
             </svg>
-            Volver
+            <span className="hidden sm:inline">Volver</span>
           </button>
-          <h1 className="text-2xl font-bold text-gray-800 flex-1 text-center">
+          <h1 className="text-lg sm:text-xl md:text-2xl font-bold text-gray-800 flex-1 text-center">
             Mis Reservaciones
           </h1>
-          <div className="w-24"></div>
+          <div className="w-16 sm:w-24"></div>
         </div>
 
         {/* Tabs */}
         <div className="bg-white border-b border-gray-300 flex">
           <button
             onClick={() => setActiveTab("reservaciones")}
-            className={`flex-1 py-3 px-6 font-semibold transition ${
+            className={`flex-1 py-2 sm:py-3 px-3 sm:px-6 font-semibold transition text-sm sm:text-base ${
               activeTab === "reservaciones"
                 ? "bg-blue-500 text-white"
                 : "bg-gray-100 text-gray-700 hover:bg-gray-200"
